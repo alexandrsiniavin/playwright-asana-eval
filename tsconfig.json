@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "types": ["node", "@playwright/test"],
+        "resolveJsonModule": true,
+        "esModuleInterop": true,
+        // "allowSyntheticDefaultImports": true,
+        "strict": true,
+        // "outDir": "dist",
+        "skipLibCheck": true
+    },
+    "include": ["tests", "src", "playwright.config.ts"]
+}
